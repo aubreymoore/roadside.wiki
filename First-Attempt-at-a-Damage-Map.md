@@ -55,4 +55,11 @@ df['damage'] = df.apply(lambda x: damage[x.label], axis='columns')
 ## Mean Damage Index
 
 * is a polygon layer made using a hexagonal grid with cell dimension of 0.001 x 0.001 degrees (we can get away with this near the equator)
-* a spatial join is used to calculate the mean damage index for points in the  
+* a spatial join is used to calculate the mean damage index for points in the point layer (20200630_132859_gps_obs.csv in this case). Thus we now have a mean damage index for all detected objects that are visible in frames within each cell. This value is used to style (apply a color) to facilitate visualization.
+
+# References
+
+I figured out how to do the spatial join from these excellent YouTubes:
+
+* QGIS 3: Making hexbin maps. https://qgis.org
+* QGIS 3: Spatial Joins. https://youtu.be/6qgh4V0GKtU
