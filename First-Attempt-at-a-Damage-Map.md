@@ -2,6 +2,24 @@
 
 This map was thrown together using QGIS 3.14.
 
+# Raw Data
+
+## Video file
+
+s3://cnas-re.uog.onepanel.io/raw-input/20200630/20200630_132859.mp4
+
+## CVAT Annotation Dump from Autoannotation Using 5-class model
+
+20200630_132859-AI.xml
+
+##GPS file
+
+s3://cnas-re.uog.onepanel.io/raw-input/20200630/20200630_132859_gps.csv
+
+## GeoJSON file
+
+s3://cnas-re.uog.onepanel.io/raw-input/20200630/20200630_132859.geojson
+
 # Layers
 
 ## OpenStreetMap
