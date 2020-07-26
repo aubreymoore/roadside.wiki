@@ -12,7 +12,7 @@ s3://cnas-re.uog.onepanel.io/raw-input/20200630/20200630_132859.mp4
 
 20200630_132859-AI.xml
 
-##GPS file
+## GPS file
 
 s3://cnas-re.uog.onepanel.io/raw-input/20200630/20200630_132859_gps.csv
 
@@ -20,7 +20,7 @@ s3://cnas-re.uog.onepanel.io/raw-input/20200630/20200630_132859_gps.csv
 
 s3://cnas-re.uog.onepanel.io/raw-input/20200630/20200630_132859.geojson
 
-# Layers
+# Map Layers
 
 ## OpenStreetMap
 is used as a base map
