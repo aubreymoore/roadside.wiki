@@ -61,5 +61,5 @@ df['damage'] = df.apply(lambda x: damage[x.label], axis='columns')
 
 I figured out how to do the spatial join from these excellent YouTubes:
 
-* QGIS 3: Making hexbin maps. https://qgis.org
+* QGIS 3: Making hexbin maps. https://www.youtube.com/watch?v=CV_WrT46HIE
 * QGIS 3: Spatial Joins. https://youtu.be/6qgh4V0GKtU
