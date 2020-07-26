@@ -37,6 +37,7 @@ s3://cnas-re.uog.onepanel.io/raw-input/20200630/20200630_132859.mp4
 * basically a merge of data from the CVAT annotation dump and georeferencing data
 * keyframe and track_id are currently unused
 * xtl, ytl, xbr, ybr define a bounding box
+* lat, lon are coordinateds of the camera position, not the object's position
 ```csv
 frame,keyframe,xtl,ytl,xbr,ybr,track_id,label,timestamp,lat,lon,damage
 88,1,1610,1084,1994,1464,0,none,2020-06-30 03:30:13.347078,13.40478362760022,144.69195112714328,0
@@ -46,9 +47,12 @@ frame,keyframe,xtl,ytl,xbr,ybr,track_id,label,timestamp,lat,lon,damage
 damage = {'none':0, 'low':1, 'medium':2, 'high':3, 'non-recoverable':4}
 df['damage'] = df.apply(lambda x: damage[x.label], axis='columns')
 ```
-
 ## 20200630_132859.geojson
-is a geojson layer 
+
+* includes a polyline for the survey route
+* see Raw Data section for details
 
 ## Mean Damage Index
-is a polygon layer.
+
+* is a polygon layer made using a hexagonal grid with cell dimension of 0.001 x 0.001 degrees (we can get away with this near the equator)
+* a spatial join is used to calculate the mean damage index for points in the  
