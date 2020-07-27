@@ -1,6 +1,8 @@
 ![](https://github.com/aubreymoore/roadside/raw/master/docs/damagemap1.png)
 
-This map was thrown together using QGIS 3.14.
+![](https://github.com/aubreymoore/roadside/raw/master/docs/damage-map-2.png)
+
+These maps were thrown together using QGIS 3.14.
 
 # Raw Data
 
